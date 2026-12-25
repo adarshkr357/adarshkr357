@@ -30,7 +30,7 @@
 - **Upstream library bug reports filed with standalone reproducers:**
   - [`pubkey/rxdb#10337`](https://github.com/pubkey/rxdb/issues/10337) — Permanent divergence when a concurrent pull skips a newer write before an unconflicted push ACK
   - [`pubkey/rxdb#10338`](https://github.com/pubkey/rxdb/issues/10338) — `metaDocument.isResolvedConflict` `_rev` mismatch suppressing post-conflict push
-  - [`apache/pouchdb#9307`](https://github.com/apache/pouchdb/issues/9307) — Zombie `finishBatch()` skipping checkpoints after a transient pipelined `changes()` failure
+  - [`apache/pouchdb#9307`](https://github.com/apache/pouchdb/issues/9307) — Zombie `finishBatch()` skipping checkpoints after a transient pipelined `changes()` failure · **fix PR [`#9311`](https://github.com/apache/pouchdb/pull/9311)**
   - [`automerge/automerge#1745`](https://github.com/automerge/automerge/issues/1745#issuecomment-8059385642) — `3.5.0` plain `Text` `"DS"` splice corruption & `3w1d` batch diff findings (verified fixed in `3.6.0`)
 
 ---
